@@ -1,0 +1,43 @@
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.sqlite3
+*.log
+*.pot
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Django secrets
+.env
+.env.local
+
+# Django static & media
+staticfiles/
+media/
+
+# Migrations cache
+*/migrations/__pycache__/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# =========================
+# Test & Coverage
+# =========================
+.coverage
+htmlcov/
+.pytest_cache/
