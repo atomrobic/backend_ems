@@ -122,6 +122,8 @@ http://127.0.0.1:8000/
 Admin panel:
 
 http://127.0.0.1:8000/admin/
+
+```text
 employee_management/
 ├── manage.py
 ├── requirements.txt
